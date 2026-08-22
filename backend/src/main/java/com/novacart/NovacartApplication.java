@@ -1,0 +1,10 @@
+package com.novacart;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class NovacartApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(NovacartApplication.class, args);
+    }
+}

@@ -1,0 +1,9 @@
+﻿backend/target/
+ml/__pycache__/
+data/dataset/
+.idea/
+.vscode/
+*.class
+*.jar
+*.war
+*.log
